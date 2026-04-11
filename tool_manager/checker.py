@@ -33,14 +33,14 @@ DEPENDENCIES = {
         "install_hint": "https://git-scm.com/downloads"
     },
     "ngspice": {
-        "name": "Ngspice",
-        "check_command": "ngspice",
-        "version_command": ["ngspice", "--version"],
-        "version_pattern": r"ngspice-(\d+)",
-        "minimum_version": "40",
-        "required_for": "Circuit simulation in eSim",
-        "install_hint": "Run: python main.py install ngspice"
-    },
+    "name": "Ngspice",
+    "check_command": "ngspice",
+    "version_command": ["ngspice", "-v"],
+    "version_pattern": r"(\d+\.?\d*)",
+    "minimum_version": "40",
+    "required_for": "Circuit simulation in eSim",
+    "install_hint": "Run: python main.py install ngspice"
+},
     "kicad": {
         "name": "KiCad",
         "check_command": "kicad",

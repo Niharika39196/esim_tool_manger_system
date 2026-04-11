@@ -5,15 +5,14 @@ import re
 
 TOOLS = {
     "ngspice": {
-        "name": "Ngspice",
-        "check_command": "ngspice",
-        "version_command": ["ngspice", "--version"],
-        "version_pattern": r"ngspice-(\d+)",
-        "winget_id": "KiCad.KiCad",
-        "choco_id": "ngspice",
-        "linux_package": "ngspice",
-        "latest_version_url": "https://sourceforge.net/projects/ngspice/files/ng-spice-rework/"
-    },
+    "name": "Ngspice",
+    "check_command": "ngspice",
+    "version_command": ["ngspice", "-v"],
+    "version_pattern": r"(\d+\.?\d*)",
+    "minimum_version": "40",
+    "required_for": "Circuit simulation in eSim",
+    "install_hint": "Run: python main.py install ngspice"
+},
     "kicad": {
         "name": "KiCad",
         "check_command": "kicad",
